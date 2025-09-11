@@ -6,14 +6,14 @@ SENSOR_PIN = board.GP16 # GPIO pin connected to the sensor's OUT signal
 '''Sensor is 3 Terminal Component with Black LED
     Wiring:
         Black on Sensor to GND on Pico
-        Red on Sensor to GND on Pico
+        Red on Sensor to VSYS on Pico
         White on Sensor to GPIO on Pico'''
 
 LED_PIN = board.GP15
 '''LED is 2 Terminal Component with Clear/White LED
     Wiring:
         Black on Sensor to GND on Pico
-        Red on Sensor to GND on Pico
+        Red on Sensor to GPIO on Pico
 '''
 
 sensor = digitalio.DigitalInOut(SENSOR_PIN)     # create a DigitalInOut object for the sensor pin
